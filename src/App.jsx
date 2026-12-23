@@ -6,6 +6,7 @@ import { Routes, Route, Link } from "react-router-dom";
 import ProductsAll from "./com/ProductAll";
 import Glove from "./com/Glove";
 import Bats from "./com/Bats";
+import Detail from "./com/Detail";
 import { useState } from "react";
 import data from "./data";
 
@@ -32,6 +33,7 @@ function App() {
         <Route path="/" element={<ProductsAll />}></Route>
         <Route path="/glove" element={<Glove />}></Route>
         <Route path="/bats" element={<Bats />}></Route>
+        <Route path="/product/:id" element={<Detail />}></Route>
       </Routes>
     </>
   );
