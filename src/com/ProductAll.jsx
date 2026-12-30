@@ -41,16 +41,19 @@ function ProductsAll() {
           className="mySwiper"
         >
           <SwiperSlide className="bg1"></SwiperSlide>
-          <SwiperSlide className="bg2"></SwiperSlide>
+          <SwiperSlide className="bg4"></SwiperSlide>
           <SwiperSlide className="bg3"></SwiperSlide>
+          <SwiperSlide className="bg2"></SwiperSlide>
         </Swiper>
       </div>
-      <h3>전체 상품</h3>
-      <ul className="contents">
-        {items.map((item) => {
-          return <Card item={item} />;
-        })}
-      </ul>
+      <div className="contents-bg">
+        <h3>전체 상품</h3>
+        <ul className="contents">
+          {items.map((item) => {
+            return <Card item={item} />;
+          })}
+        </ul>
+      </div>
     </>
   );
 }
